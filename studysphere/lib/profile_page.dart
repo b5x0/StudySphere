@@ -22,7 +22,7 @@ class ProfilePage extends StatelessWidget {
           ListTile(
             leading: Icon(Icons.school),
             title: Text('Education'),
-            subtitle: Text('Computer Science, University of XYZ'),
+            subtitle: Text('Software Engineering, University of Sousse'),
           ),
           ListTile(
             leading: Icon(Icons.emoji_events),
